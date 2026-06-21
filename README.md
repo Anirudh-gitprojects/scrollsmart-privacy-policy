@@ -1,0 +1,1 @@
+# scrollsmart-privacy-policy
