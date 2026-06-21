@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective Date:** December 29, 2025
+**Effective Date:** June 21, 2026
 
 This Privacy Policy applies to the **ScrollSmart** mobile application ("Application"), developed and provided by **IndieStudios** ("Service Provider") as a Freemium service. The Application is provided on an **"AS IS"** basis.
 
